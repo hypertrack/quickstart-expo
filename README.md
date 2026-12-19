@@ -2,7 +2,7 @@
 
 [![GitHub](https://img.shields.io/github/license/hypertrack/quickstart-expo?color=orange)](./LICENSE)
 [![hypertrack-sdk-expo](https://img.shields.io/badge/hypertrack_sdk_expo-7.1.0-brightgreen.svg)](https://github.com/hypertrack/sdk-expo)
-[![hypertrack-sdk-react-native](https://img.shields.io/badge/hypertrack_sdk_react_native-14.3.0-brightgreen.svg)](https://github.com/hypertrack/sdk-react-native)
+[![hypertrack-sdk-react-native](https://img.shields.io/badge/hypertrack_sdk_react_native-14.4.0-brightgreen.svg)](https://github.com/hypertrack/sdk-react-native)
 
 [HyperTrack](https://www.hypertrack.com/) lets you add live location tracking to your mobile app. Live location is made available along with ongoing activity, tracking controls and tracking outage with reasons.
 
@@ -16,15 +16,15 @@ For information about how to get started with React Native SDK, please check thi
 
 [Sign up](https://dashboard.hypertrack.com/signup) for HyperTrack and get your publishable key from the [Setup page](https://dashboard.hypertrack.com/setup).
 
-### Setup the project
+### Set up the project
 
-- `npm install`
-- `npx expo prebuild`
-- `npx pod-install`
+```sh
+git clone https://github.com/hypertrack/quickstart-expo.git
+cd quickstart-expo
+npm ci
+```
 
-### Set your publishable key
-
-Follow the [instructions on setting up publishable key](https://hypertrack.com/docs/install-sdk-expo#set-the-publishable-key) in our docs.
+Set `publishableKey` for the HyperTrack plugin in [app.json](app.json) before running `npx expo prebuild`. This generates the Android and iOS projects.
 
 ### Setup silent push notifications
 
@@ -48,15 +48,17 @@ Depending on your workflow you'll want to run the project in following ways:
   - android: `npx expo run:android`
   - ios: `npx expo run:ios`
 
-### Enable permissions
+### Grant permissions
 
-Enable location and activity permissions (choose "Always Allow" for location).
+[Grant required permissions to the app](https://hypertrack.com/docs/install-sdk-react-native#grant-the-permissions-to-the-app)
 
 ### Start tracking
 
 Press `Start tracking` button.
 
 To see the device on a map, open the [HyperTrack dashboard](https://dashboard.hypertrack.com/).
+
+The app will create a driver with driver handle `test_driver_quickstart_expo_<your platform>`
 
 ## Support
 
