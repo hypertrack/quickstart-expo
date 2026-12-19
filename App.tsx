@@ -88,7 +88,7 @@ const App = () => {
         /**
          * Worker handle is used to link the device and the worker.
          * You can use any unique user identifier here.
-         * The recommended way is to set it on app login in set it to null on logout
+         * The recommended way is to set it on app login and set it to an empty string "" on logout
          * (to remove the link between the device and the worker)
          **/
         HyperTrack.setWorkerHandle(
